@@ -12,13 +12,13 @@ Right now I'm exploring multilingual NLP and retrieval for document Q&A. I'm ope
 
 ## Selected work
 
-### [Dahype · Sphere recommender](https://github.com/124-CE/124-CE/tree/main/Dahype)
+### [Dahype · Sphere recommender](https://github.com/124-CE/dahype-sphere-recommender)
 
 I used 100,836 MovieLens ratings to simulate community memberships. EASE with diversity reranking improved **NDCG@10 from 0.045 to 0.080** over popularity on held-out data.
 
 The most useful finding came from tracing a miss. None of the 761 items with zero prior members reached the shortlist, so I tested a separate way to surface them.
 
-[View experiments](https://github.com/124-CE/124-CE/tree/main/Dahype#research-questions-and-decisions) &nbsp; · &nbsp; [Run in Colab](https://colab.research.google.com/github/124-CE/124-CE/blob/main/Dahype/Dahype_Sphere_Recommendations.ipynb)
+[View experiments](https://github.com/124-CE/dahype-sphere-recommender#research-questions-and-decisions) &nbsp; · &nbsp; [Run in Colab](https://colab.research.google.com/github/124-CE/dahype-sphere-recommender/blob/main/Dahype_Sphere_Recommendations.ipynb)
 
 ### [CreditNirvana · Skip-trace prioritisation](https://github.com/124-CE/CreditNirvana-ps2-rpc-skiptrace)
 
